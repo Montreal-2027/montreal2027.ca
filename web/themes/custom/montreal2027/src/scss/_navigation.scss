@@ -5,13 +5,53 @@
 
   & li {
     & span {
-      color: var(--color-black)
+      color: var(--color-black);
+      user-select: none;
+      & a {
+        color: var(--color-black);
+      }
     }
 
     & ul {
-      top: 2rem;
+      top: 1.8rem;
     }
   }
+
+  /* Each of the menu items needs to have a white background color. Without this, if a 3rd-level menu
+     is opened, the 2nd-level menu has a translucent background */
+  li ul li {
+    background-color: var(--color-white)!important;
+  }
+
+  /* Target the list item currently being hovered */
+  li.sfHover {
+    background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.3));
+    color: var(--color-white);
+  }
+
+  li.sfHover.menuparent {
+      color: var(--color-white);
+  }
+
+  /* Ensure parent items remain highlighted when hovering submenus */
+  li:hover > a,
+  li.sfHover > a {
+    background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.3))!important;
+      color: var(--color-white);
+  }
+
+  /* Handle focus states for accessibility */
+  a:focus,
+  a:hover,
+  a:active {
+    background: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.3))!important;
+      color: #fff;
+  }
+
+  /* Force the Home and Register menus to be the same color as the other ones */
+  li.sf-no-children a {
+    color: var(--color-black);
+}
 
   @media (min-width: 1200px) {
     & > li > ul > li.menuparent > ul {
@@ -22,6 +62,8 @@
       padding-left: .75rem;
     }
   }
+
+
 }
 
 .dropdown-menu {
