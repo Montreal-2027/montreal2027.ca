@@ -1,4 +1,4 @@
-# Graph Report - montreal2027.ca  (2026-12-01)
+# Graph Report - montreal2027.ca  (2026-12-04)
 
 ## Corpus Check
 - cluster-only mode — file stats not available
