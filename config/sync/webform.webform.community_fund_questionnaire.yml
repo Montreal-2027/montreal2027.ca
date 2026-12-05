@@ -15,13 +15,13 @@ categories: {  }
 elements: |-
   introduction:
     '#type': webform_markup
-    '#markup': '<h2>Community Fund Questionnaire</h2><p style="-webkit-text-stroke-width:0px;background-color:rgba(255, 255, 255, 0.65);box-sizing:border-box;color:oklch(0 0 0);font-family:&quot;Noto Sans&quot;, sans-serif;font-size:20px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:400;letter-spacing:normal;line-height:clamp(1.125rem, 1.025rem + 0.5vw, 1.625rem);margin:0px 0px 0.8em;orphans:2;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;">The Montréal Worldcon Community Fund, inspired by the funds and initiatives that have come before, is here to facilitate bringing more people into our community. The Montréal Community Fund is intended to help defray the expenses of attending Montréal 2027.</p><p style="-webkit-text-stroke-width:0px;background-color:rgba(255, 255, 255, 0.65);box-sizing:border-box;color:oklch(0 0 0);font-family:&quot;Noto Sans&quot;, sans-serif;font-size:20px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:400;letter-spacing:normal;line-height:clamp(1.125rem, 1.025rem + 0.5vw, 1.625rem);margin:0px 0px 0.8em;orphans:2;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;">Please fill out the following application if you wish to be considered for a Community Fund grant. All information will be kept confidential.</p>'
+    '#markup': '<h2>Community Fund Questionnaire</h2><p>The Montréal Worldcon Community Fund, inspired by the funds and initiatives that have come before, is here to facilitate bringing more people into our community. The Montréal Community Fund is intended to help defray the expenses of attending Montréal 2027.</p><p>Please fill out the following application if you wish to be considered for a Community Fund grant. All information will be kept confidential.</p>'
   horizontal_rule:
     '#type': webform_horizontal_rule
   legal_name:
     '#type': textfield
     '#title': 'Your legal name'
-    '#description': '<p><span style="-webkit-text-stroke-width:0px;background-color:rgba(255, 255, 255, 0.65);color:oklch(0 0 0);display:inline !important;float:none;font-family:&quot;Noto Sans&quot;, sans-serif;font-size:17px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;">This must be the legal name that you use for financial transactions. (This does </span><strong style="-webkit-text-stroke-width:0px;background-color:rgba(255, 255, 255, 0.65);box-sizing:border-box;color:oklch(0 0 0);font-family:&quot;Noto Sans&quot;, sans-serif;font-size:17px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;letter-spacing:normal;orphans:2;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;">NOT</strong><span style="-webkit-text-stroke-width:0px;background-color:rgba(255, 255, 255, 0.65);color:oklch(0 0 0);display:inline !important;float:none;font-family:&quot;Noto Sans&quot;, sans-serif;font-size:17px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;"> have to be the name on your badge; this is needed to deliver </span><strong style="-webkit-text-stroke-width:0px;background-color:rgba(255, 255, 255, 0.65);box-sizing:border-box;color:oklch(0 0 0);font-family:&quot;Noto Sans&quot;, sans-serif;font-size:17px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;letter-spacing:normal;orphans:2;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;">ANY</strong><span style="-webkit-text-stroke-width:0px;background-color:rgba(255, 255, 255, 0.65);color:oklch(0 0 0);display:inline !important;float:none;font-family:&quot;Noto Sans&quot;, sans-serif;font-size:17px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;"> award.)</span></p>'
+    '#description': '<p>This must be the legal name that you use for financial transactions. (This does <strong>NOT </strong>have to be the name on your badge; this is needed to deliver <strong>ANY </strong>award.)</p>'
     '#required': true
     '#required_error': 'Please enter your name'
     '#label_attributes':
@@ -34,7 +34,7 @@ elements: |-
   additional_considerations:
     '#type': checkboxes
     '#title': 'Additional considerations'
-    '#description': '<p><span style="-webkit-text-stroke-width:0px;background-color:rgba(255, 255, 255, 0.65);color:oklch(0 0 0);display:inline !important;float:none;font-family:&quot;Noto Sans&quot;, sans-serif;font-size:17px;font-style:normal;font-variant-caps:normal;font-variant-ligatures:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-decoration-color:initial;text-decoration-style:initial;text-decoration-thickness:initial;text-indent:0px;text-transform:none;white-space:normal;widows:2;word-spacing:0px;">(Please check all that apply)</span></p>'
+    '#description': '<p>(Please check all that apply)</p>'
     '#options':
       racial_ethnic: 'I am a fan or program participant from a marginalized racial or ethnic group'
       lgbtqia: 'I am a fan or program participant that identifies as a member of the LGBTQIA+ community'
@@ -45,6 +45,7 @@ elements: |-
     '#options':
       'yes': 'Yes'
       'no': 'No'
+    '#options_display': side_by_side
     '#required': true
     '#required_error': 'Please indicate if this is your first WorldCon.'
   wsfs_membership:
@@ -53,6 +54,7 @@ elements: |-
     '#options':
       'yes': 'Yes'
       'no': 'No'
+    '#options_display': side_by_side
     '#required': true
     '#required_error': 'Please indicate if you have a WSFS membership.'
   attending_membership:
@@ -61,11 +63,14 @@ elements: |-
     '#options':
       'yes': 'Yes'
       'no': 'No'
+    '#options_display': side_by_side
     '#required': true
     '#required_error': 'Please indicate if you have an Attending Membership'
   hotel_reservation:
     '#type': select
     '#title': 'Do you have a hotel reservation?'
+    '#field_prefix': '<fieldset>'
+    '#field_suffix': '</fieldset>'
     '#options':
       westin: 'I have a reservation at Le Westin Montréal'
       doubletree: 'I have a reservation at the Doubletree by Hilton Montréal Downtown'
@@ -77,6 +82,8 @@ elements: |-
       no_reservation: 'I do not have a hotel reservation at this time'
     '#required': true
     '#required_error': 'Please indicate if you have a hotel reservation'
+    '#label_attributes':
+      style: 'font-weight: bold'
   sharing_hotel_room:
     '#type': radios
     '#title': 'Are you sharing your hotel room or other accommodation with one or more other people?'
@@ -84,6 +91,7 @@ elements: |-
       'yes': 'Yes'
       'no': 'No'
       unsure: 'Unsure at this time'
+    '#options_display': side_by_side
     '#required': true
     '#required_error': 'Please indicate if you are sharing accommodation'
   contact_language:
@@ -92,6 +100,7 @@ elements: |-
     '#options':
       english: English
       french: French
+    '#options_display': side_by_side
     '#required': true
     '#required_error': 'Please indicate your preferred language'
 css: ''
