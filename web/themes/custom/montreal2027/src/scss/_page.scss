@@ -148,6 +148,58 @@
           }
         }
       }
+
+      & details {
+        border: 0;
+
+        & details, p {
+          margin: 0 0 1rem 0;
+        }
+
+        & > .details-wrapper {
+          padding: 0.5rem 1.5rem 0;
+        }
+        
+        & > summary {
+          align-items: center;
+          cursor: pointer;
+          display: flex;
+          font-family: var(--header-font);
+          font-size: var(--font-size-h4);
+          font-weight: var(--font-weight-bold);
+          gap: .5rem;
+          line-height: calc(var(--font-size-h4) + .25rem);
+          list-style: none;
+
+          &::-webkit-details-marker {
+            display: none;
+          }
+
+          &::before {
+            border-block: .35em solid transparent;
+            border-inline-start: .55em solid currentColor;
+            content: '';
+            flex: 0 0 auto;
+          }
+
+          &::marker {
+            content: '';
+          }
+
+          & h5 {
+            margin: 0;
+          }
+
+          & img {
+            box-shadow: none;
+            margin: 0;
+          }
+        }
+
+        &[open] > summary::before {
+          transform: rotate(90deg);
+        }
+      }
     }
 
     &.has-carousel {
