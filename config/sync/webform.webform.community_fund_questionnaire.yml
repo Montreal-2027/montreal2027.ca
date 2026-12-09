@@ -210,10 +210,10 @@ settings:
   draft_pending_multiple_message: ''
   confirmation_type: page
   confirmation_url: ''
-  confirmation_title: ''
-  confirmation_message: ''
+  confirmation_title: 'Thank you'
+  confirmation_message: '<p>Thank you for submitting an application for the Montréal 2027 <a href="/community-fund">Community Fund</a>. Applications will be processed as soon as possible.&nbsp; We will make the first round of financial decisions in March 2027.&nbsp; The last day to apply for a membership or assistance is August 1, 2027.</p><p><br>&nbsp;</p>'
   confirmation_attributes: {  }
-  confirmation_back: true
+  confirmation_back: false
   confirmation_back_label: ''
   confirmation_back_attributes: {  }
   confirmation_exclude_query: false
@@ -287,5 +287,58 @@ access:
     roles: {  }
     users: {  }
     permissions: {  }
-handlers: {  }
+handlers:
+  remote_http_operations:
+    id: remote_post
+    handler_id: remote_http_operations
+    label: 'Send to Google Sheets'
+    notes: ''
+    status: true
+    conditions: {  }
+    weight: 0
+    settings:
+      method: POST
+      type: json
+      excluded_data:
+        serial: serial
+        sid: sid
+        uuid: uuid
+        token: token
+        uri: uri
+        created: created
+        completed: completed
+        changed: changed
+        in_draft: in_draft
+        current_page: current_page
+        remote_addr: remote_addr
+        uid: uid
+        langcode: langcode
+        webform_id: webform_id
+        entity_type: entity_type
+        entity_id: entity_id
+        locked: locked
+        sticky: sticky
+        notes: notes
+        metatag: metatag
+      custom_data: ''
+      custom_options: ''
+      file_data: true
+      cast: false
+      check_access: false
+      debug: false
+      completed_url: 'https://script.google.com/macros/s/AKfycbyEK5v0ziK5h90qBMeAU9iBVPNtm0if6MwCUCNFGtaGxixRLur-PixewToGd1RZ8tAt/exec'
+      completed_custom_data: ''
+      updated_url: ''
+      updated_custom_data: ''
+      deleted_url: ''
+      deleted_custom_data: ''
+      draft_created_url: ''
+      draft_created_custom_data: ''
+      draft_updated_url: ''
+      draft_updated_custom_data: ''
+      converted_url: ''
+      converted_custom_data: ''
+      message: ''
+      messages: {  }
+      error_url: ''
 variants: {  }
