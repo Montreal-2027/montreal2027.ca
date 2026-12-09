@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "b33f992db62c385f076ca751056007a2",
+    "content-hash": "4514ecedbd358c6b7154daef9ce8d56a",
     "packages": [
         {
             "name": "asm89/stack-cors",
@@ -1502,8 +1502,7 @@
             "homepage": "https://www.drupal.org/project/chosen",
             "support": {
                 "source": "https://git.drupalcode.org/project/chosen"
-            },
-            "published-time": "2024-09-02T20:04:00+00:00"
+            }
         },
         {
             "name": "drupal/ckeditor5_open_new_tab",
@@ -1810,8 +1809,7 @@
             "homepage": "https://www.drupal.org/project/clientside_validation",
             "support": {
                 "source": "https://git.drupalcode.org/project/clientside_validation"
-            },
-            "published-time": "2025-02-12T04:51:45+00:00"
+            }
         },
         {
             "name": "drupal/conditional_fields",
@@ -3065,8 +3063,7 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/extlink",
                 "issues": "https://www.drupal.org/project/issues/extlink"
-            },
-            "published-time": "2026-11-18T15:35:12+00:00"
+            }
         },
         {
             "name": "drupal/facets",
@@ -3310,10 +3307,13 @@
             ],
             "description": "Provides a file metadata plugin for EXIF image information.",
             "homepage": "https://www.drupal.org/project/file_mdm",
+            "keywords": [
+                "Actively maintained",
+                "Developer tools"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/file_mdm"
-            },
-            "published-time": "2025-07-10T19:28:22+00:00"
+            }
         },
         {
             "name": "drupal/file_mdm_font",
@@ -3345,10 +3345,13 @@
             ],
             "description": "Provides a file metadata plugin for TTF/OTF/WOFF font information.",
             "homepage": "https://www.drupal.org/project/file_mdm",
+            "keywords": [
+                "Actively maintained",
+                "Developer tools"
+            ],
             "support": {
                 "source": "https://git.drupalcode.org/project/file_mdm"
-            },
-            "published-time": "2025-07-10T19:28:22+00:00"
+            }
         },
         {
             "name": "drupal/first_paragraph",
@@ -4205,8 +4208,7 @@
             "homepage": "https://www.drupal.org/project/menu_item_role_access",
             "support": {
                 "source": "https://git.drupalcode.org/project/menu_item_role_access"
-            },
-            "published-time": "2024-09-24T14:50:28+00:00"
+            }
         },
         {
             "name": "drupal/menu_link_attributes",
@@ -4926,8 +4928,7 @@
             "support": {
                 "source": "https://git.drupalcode.org/project/private_content",
                 "issues": "https://www.drupal.org/project/issues/private_content"
-            },
-            "published-time": "2026-08-29T20:06:29+00:00"
+            }
         },
         {
             "name": "drupal/recreate_block_content",
@@ -12685,5 +12686,5 @@
     "platform-overrides": {
         "php": "8.3"
     },
-    "plugin-api-version": "2.11.0"
+    "plugin-api-version": "2.9.0"
 }
