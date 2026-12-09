@@ -5,11 +5,47 @@
 
   & li {
     & span {
-      color: var(--color-black)
+      color: var(--color-black);
+      user-select: none;
+      & a {
+        color: var(--color-black);
+      }
     }
 
     & ul {
-      top: 2rem;
+      top: 1.8rem;
+    }
+  }
+
+  /* Each of the menu items needs to have a white background color. Without this, if a 3rd-level menu
+     is opened, the 2nd-level menu has a translucent background */
+  &.sf-menu.sf-style-default {
+    ul {
+      background-color: var(--color-white);
+    }
+
+    /* Target the list item currently being hovered */
+    li.sfHover {
+      background: var( --menu-active-trail-background);
+    }
+
+    /* Ensure parent items remain highlighted when hovering submenus */
+    li.sf-depth-2:hover > a, li.sf-depth-3:hover > a,
+    li.sf-depth-2.sfHover > a, li.sf-depth-3.sfHover > a  {
+      background: var( --menu-active-trail-background);
+    }
+
+    /* Handle focus states for accessibility */
+    a:focus,
+    a:hover,
+    a:active {
+      background: var( --menu-active-trail-background);
+        color: #fff;
+    }
+
+    /* Force the Home and Register menus to be the same color as the other ones */
+    li.sf-no-children a {
+      color: var(--color-black);
     }
   }
 
