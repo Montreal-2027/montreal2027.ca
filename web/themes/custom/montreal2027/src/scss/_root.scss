@@ -39,6 +39,7 @@
   --guest-header-color: var(--color-light-cadmium-red);
   --header-font: "Noto Serif", serif;
   --link-color: var(--color-blue);
+  --menu-active-trail-background: linear-gradient(rgba(0,0,0,0.2));
   --more-link-color: var(--color-light-azure);
   --shadow-color: var(--color-black);
   --site-breadcrumb-height: 1.5rem;
@@ -57,7 +58,7 @@
   margin: 0;
   min-height: 100dvh;
   scroll-behavior: smooth;
-
+  
   @media (min-width: 1200px) {
     --site-primary-menu-height: 2rem;
   }
