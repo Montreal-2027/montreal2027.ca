@@ -1,4 +1,4 @@
-# Graph Report - montreal2027.ca  (2026-12-09)
+# Graph Report - montreal2027.ca  (2026-12-10)
 
 ## Corpus Check
 - cluster-only mode — file stats not available
@@ -9,7 +9,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `29481e96`
+- Built from commit: `3a027692`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
