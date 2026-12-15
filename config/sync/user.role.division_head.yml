@@ -4,6 +4,6 @@ status: true
 dependencies: {  }
 id: division_head
 label: 'Division Head'
-weight: 1
+weight: 0
 is_admin: false
 permissions: {  }

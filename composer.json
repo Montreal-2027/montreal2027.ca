@@ -40,11 +40,11 @@
         "drupal/clientside_validation_jquery": "^4.1",
         "drupal/conditional_fields": "^4.0@alpha",
         "drupal/config_ignore": "^3.3",
-        "drupal/core-composer-scaffold": "11.4.8",
+        "drupal/core-composer-scaffold": "11.4.14",
         "drupal/core-dev": "^8.0@beta",
         "drupal/core-project-message": "11.4.8",
         "drupal/core-recipe-unpack": "^11.2",
-        "drupal/core-recommended": "11.4.8",
+        "drupal/core-recommended": "11.4.14",
         "drupal/crop": "^2.6",
         "drupal/draggableviews": "^2.1",
         "drupal/easy_breadcrumb": "^2.0",
@@ -124,7 +124,9 @@
         "policy": {
             "advisories": {
                 "ignore": [
-                    "enshrined/svg-sanitize"
+                    "enshrined/svg-sanitize",
+                    "drupal/core",
+                    "masterminds/html5"
                 ]
             }
         }

@@ -77,7 +77,6 @@ module:
   migrate_plus: 0
   migrate_spreadsheet: 0
   migrate_tools: 0
-  montreal2027_auth: 0
   montreal2027_tools: 0
   mysql: 0
   node: 0
@@ -133,7 +132,6 @@ module:
   wse: 0
   wse_preview: 0
   wse_task_monitor: 0
-  extlink: 1
   pathauto: 1
   content_translation: 10
   views: 10
