@@ -2,7 +2,12 @@ _core:
   default_config_hash: IgOVnECx6lbVt6JVFnadoEEugneDf3UblPZnOzov43Q
 mode: simple
 ignored_config_entities:
+  - block.block.montreal2027_areaheadresources
+  - block.block.montreal2027_content
+  - block.block.montreal2027_requestrole
   - block.block.montreal2027_socialmedialinks
+  - block.block.montreal2027_webteamresourcesanddocumentation
+  - extlink.settings
   - mailsystem.settings
   - montreal2027_tools.guest_settings
   - montreal2027_tools.staff_page_settings
