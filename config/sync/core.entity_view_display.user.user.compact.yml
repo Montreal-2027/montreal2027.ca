@@ -18,6 +18,7 @@ bundle: user
 mode: compact
 content: {  }
 hidden:
+  created: true
   field_first_name: true
   field_last_name: true
   field_title: true

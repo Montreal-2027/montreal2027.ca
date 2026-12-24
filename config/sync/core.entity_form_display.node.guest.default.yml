@@ -50,6 +50,12 @@ content:
     region: content
     settings: {  }
     third_party_settings: {  }
+  private:
+    type: private
+    weight: 1
+    region: content
+    settings: {  }
+    third_party_settings: {  }
   status:
     type: boolean_checkbox
     weight: 4
@@ -67,6 +73,11 @@ content:
     third_party_settings: {  }
   translation:
     weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  url_redirects:
+    weight: 50
     region: content
     settings: {  }
     third_party_settings: {  }

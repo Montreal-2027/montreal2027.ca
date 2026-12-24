@@ -50,6 +50,13 @@ content:
   links:
     weight: 100
     region: content
+  private:
+    type: private
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 1
+    region: content
 hidden:
   entity_workspace_status: true
   langcode: true
