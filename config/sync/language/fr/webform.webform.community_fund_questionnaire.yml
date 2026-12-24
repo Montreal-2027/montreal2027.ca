@@ -1,0 +1,65 @@
+title: 'Questionnaire pour le fonds communautaire'
+description: "<p>Ce formulaire vous permettra d'appliquer au programme de soutien financier pour votre participation à la Worldcon Montréal 2027.</p>"
+elements: |
+  introduction:
+    '#markup': "<h2>Questionnaire pour le fonds communautaire</h2><p>Le Fonds communautaire de la Worldcon Montréal s'inspire des fonds et initiatives précédents et vise à faciliter la venue du plus grand nombre possible de membres de notre communauté. Le Fonds communautaire de Montréal constitue une aide au paiement des frais pour venir à Montréal 2027.<br>Veuillez remplir le formulaire suivant si vous souhaitez demander une bourse du Fonds communautaire. Toutes les informations resteront confidentielles.</p>"
+  legal_name:
+    '#title': 'Quel est votre nom légal?'
+    '#description': "<p>Il doit s'agir du nom légal que vous utilisez pour les transactions financières. (Ce n'est PAS nécessairement le nom qui figurera sur votre badge. Il est obligatoire pour octroyer N'IMPORTE QUELLE bourse.)</p>"
+    '#required_error': 'Veuillez saisir votre nom'
+  email_address:
+    '#title': 'Votre adresse courriel'
+    '#required_error': 'Veuillez saisir votre adresse courriel'
+  additional_considerations:
+    '#title': 'Considérations supplémentaires'
+    '#description': "<p>(Veuillez cocher tout ce qui s'applique)</p>"
+    '#options':
+      racial_ethnic: "Je suis une personne passionnée ou qui participe au programme qui est issue d'un groupe racial ou ethnique marginalisé"
+      lgbtqia: "Je suis une personne passionnée ou qui participe au programme qui s'identifie comme membre la communauté LGBTQIA+"
+      near_montreal: 'Je suis une personne passionnée ou qui participe au programme qui réside à Montréal ou à proximité (dans un rayon de 250 km)'
+  first_worldcon:
+    '#title': 'Est-ce que Montréal 2027 sera votre première Worldcon?'
+    '#options':
+      'yes': Oui
+      'no': Non
+    '#required_error': "Veuillez indiquer s'il s'agit de votre première Worldcon"
+  wsfs_membership:
+    '#title': 'Êtes-vous membre de la WSFS?'
+    '#options':
+      'yes': Oui
+      'no': Non
+    '#required_error': 'Veuillez indiquer si vous êtes membre de la WSFS'
+  attending_membership:
+    '#title': 'Avez-vous une adhésion de type « participant » à la Worldcon Montréal 2027?'
+    '#options':
+      'yes': Oui
+      'no': Non
+    '#required_error': 'Veuillez indiquer si vous avez une adhésion de type « participant » à la Worldcon Montréal 2027 '
+  hotel_reservation:
+    '#title': 'Avez-vous réservé un hôtel?'
+    '#options':
+      westin: "J'ai réservé au Westin Montréal"
+      doubletree: "J'ai réservé au Hilton Montréal Centre-Ville"
+      embassy_suites: "J'ai réservé au Embassy Suites par Hilton Montréal"
+      monville: "J'ai réservé à l'Hôtel Monville"
+      holiday_inn: "J'ai réservé au Holiday Inn Montréal Centre-Ville"
+      travelodge: "J'ai réservé  au Travelodge Montréal Centre"
+      other_arrangements: "J'ai pris d'autres dispositions."
+      no_reservation: "Je n'ai pas encore réservé d'hôtel pour le moment."
+    '#required_error': 'Veuillez indiquer si vous avez réservé un hôtel'
+  sharing_hotel_room:
+    '#title': "Partagez-vous votre chambre d'hôtel ou votre hébergement avec une ou plusieurs autres personnes?"
+    '#options':
+      'yes': Oui
+      'no': Non
+      unsure: Incertain
+    '#required_error': 'Veuillez indiquer si vous prévoyez partager vos accomodations'
+  contact_language:
+    '#title': 'Si nous avons besoin de vous contacter au sujet de votre demande, quelle langue préférez-vous'
+    '#options':
+      english: Anglais
+      french: Français
+    '#required_error': 'Veuillez indiquer votre langue de préférence'
+settings:
+  confirmation_title: Merci
+  confirmation_message: '<p>Merci de votre soumission au <a href="/community-fund">Fonds communautaire</a> de Montréal 2027. Les demandes seront traitées dès que possible. Les premières rondes de décision sont prévues pour mars 2027. La dernière journée pour appliquer est le 1er août 2027.&nbsp;</p>'

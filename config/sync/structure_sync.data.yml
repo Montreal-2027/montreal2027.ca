@@ -8,7 +8,7 @@ menus:
     description: null
     enabled: true
     expanded: false
-    weight: -48
+    weight: -46
     langcode: en
     uuid: 2898ad03-37cd-4a74-bffe-f7d76342d896
     options: {  }
@@ -21,7 +21,7 @@ menus:
     description: null
     enabled: true
     expanded: false
-    weight: -48
+    weight: -49
     langcode: en
     uuid: 83039fa9-1e1c-48a6-87c7-6062e380e0eb
     options: {  }
@@ -73,7 +73,7 @@ menus:
     description: null
     enabled: true
     expanded: false
-    weight: -46
+    weight: -47
     langcode: en
     uuid: a0cd243b-1364-48c5-b8c2-166163fb4a76
     options: {  }
@@ -133,7 +133,7 @@ menus:
     menu_name: main
     title: Hotels
     parent: 'menu_link_content:2b56d8b8-0a1a-4e24-8dec-89e51368b268'
-    uri: 'entity:node/21'
+    uri: 'entity:node/84'
     link_title: ''
     description: null
     enabled: true
@@ -151,7 +151,7 @@ menus:
     description: null
     enabled: true
     expanded: false
-    weight: -49
+    weight: -50
     langcode: en
     uuid: 9d39147e-9760-4361-9758-c9f8b6249e43
     options: {  }
@@ -190,7 +190,7 @@ menus:
     description: null
     enabled: true
     expanded: false
-    weight: -44
+    weight: -39
     langcode: en
     uuid: 97762b64-3290-4848-9f1f-d7c2f0a6e13e
     options: {  }
@@ -216,7 +216,7 @@ menus:
     description: null
     enabled: true
     expanded: false
-    weight: -47
+    weight: -48
     langcode: en
     uuid: 280f2bf5-d38a-46cd-9028-ea5368bb82f9
     options: {  }
@@ -248,7 +248,7 @@ menus:
     options: {  }
   -
     menu_name: main
-    title: Register
+    title: Registration
     parent: 'menu_link_content:6a7a8397-874e-4acc-9bea-20c9cb0bd0b1'
     uri: 'https://reg.montreal2027.ca'
     link_title: ''
@@ -270,7 +270,7 @@ menus:
     description: null
     enabled: true
     expanded: false
-    weight: -42
+    weight: -38
     langcode: en
     uuid: b9cdad1e-428f-4ef6-989f-c6d3fbe43e15
     options: {  }
@@ -322,7 +322,7 @@ menus:
     description: null
     enabled: true
     expanded: false
-    weight: -45
+    weight: -42
     langcode: en
     uuid: b8e6d90d-c25b-484a-8f27-27737af7804c
     options: {  }
@@ -348,7 +348,7 @@ menus:
     description: null
     enabled: true
     expanded: false
-    weight: -46
+    weight: -43
     langcode: en
     uuid: 9a86b23a-b1ee-49b4-8e05-bb4d89e255fc
     options: {  }
@@ -374,7 +374,7 @@ menus:
     description: null
     enabled: true
     expanded: false
-    weight: -41
+    weight: -37
     langcode: en
     uuid: c507b977-221f-49d4-b96b-732035224f6a
     options: {  }
@@ -413,7 +413,7 @@ menus:
     description: null
     enabled: true
     expanded: false
-    weight: -40
+    weight: -36
     langcode: en
     uuid: fb755237-2d6a-452e-9d72-36d202e0b32b
     options:
@@ -428,7 +428,7 @@ menus:
     description: null
     enabled: true
     expanded: false
-    weight: -45
+    weight: -46
     langcode: en
     uuid: 6de2c018-c557-455e-8dfb-2e26f9ed790e
     options: {  }
@@ -454,7 +454,7 @@ menus:
     description: null
     enabled: true
     expanded: false
-    weight: -43
+    weight: -40
     langcode: en
     uuid: 74f5d9c3-c00d-418a-a302-f17b87034d9f
     options: {  }
