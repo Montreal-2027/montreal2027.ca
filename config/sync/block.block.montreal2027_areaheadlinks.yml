@@ -18,8 +18,8 @@ provider: null
 plugin: 'block_content:bd499251-c105-4831-b796-211e19a0816d'
 settings:
   id: 'block_content:bd499251-c105-4831-b796-211e19a0816d'
-  label: 'Area Head Links'
-  label_display: '0'
+  label: 'Area Head Resources'
+  label_display: visible
   provider: block_content
   view_mode: full
 visibility:
@@ -30,7 +30,11 @@ visibility:
       user: '@user.current_user_context:current_user'
     roles:
       administrator: administrator
+      division_head: division_head
+      deputy_dh: deputy_dh
+      division_admin: division_admin
       area_head: area_head
+      deputy_area_head: deputy_area_head
   request_path:
     id: request_path
     negate: false
