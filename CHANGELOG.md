@@ -2,6 +2,12 @@
 
 ## Changelog
 ---
+## 1.1.5 (2016-12-23)
+- Updated Config Ignore
+- Updated Area Head and above block
+- Removed Division Head block
+- Added French translation for the Community Fund quesitionaire
+
 ## 1.1.4 (2026-12-09)
 - AH, DAH, DH, DDH, and DAdmin role request form
 - Added a Name field to the user entity
